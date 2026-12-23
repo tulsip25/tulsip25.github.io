@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IO psychology, data and AI</title>
+<meta name="claude:search" content="Tulsi Patel’s portfolio on IO psychology and HR, with an interest in AI. Visitors open answers to recruiter questions, explore a dot chart of a synthetic hiring project and play a short candidate-waiting game.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef1f8;--ink:#16204a;--soft:#4c5680;--card:#fff;--blue:#2f47e6;--on:#fff;--coral:#e8503c;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#101633;--ink:#eef1ff;--soft:#aab3da;--card:#1a2247;--blue:#8c9bff;--on:#101633;--coral:#ff7a66}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#101633;--ink:#eef1ff;--soft:#aab3da;--card:#1a2247;--blue:#8c9bff;--on:#101633;--coral:#ff7a66}
+:root[data-theme="pastel"]{color-scheme:light;--bg:#fbeaf2;--ink:#33214a;--soft:#5d4a72;--card:#fffafd;--blue:#6b3fa0;--on:#fff;--coral:#c2410c}
+textarea{width:100%;max-width:520px;display:block;margin-bottom:12px;padding:12px;border:2px solid var(--blue);border-radius:14px;background:var(--card);color:var(--ink);font:inherit}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Instrument Sans',system-ui,sans-serif}
+main{max-width:980px;margin:auto;padding:24px 20px 48px}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.08;margin:0 0 14px}
+h1{font-size:clamp(2.4rem,7vw,4.6rem);letter-spacing:-.025em;max-width:13ch}
+h2{font-size:2rem}
+p{max-width:58ch;color:var(--soft);margin:0 0 16px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:56px;font-weight:600}
+a.btn,button{font:600 1rem 'Instrument Sans',system-ui,sans-serif;border:2px solid var(--blue);border-radius:99px;padding:9px 18px;text-decoration:none;cursor:pointer}
+a.btn{background:var(--blue);color:var(--on)}
+button{background:none;color:var(--ink)}
+button[aria-pressed="true"]{background:var(--blue);color:var(--on)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+section{margin-top:64px}
+.ask{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 12px}
+.lab{border:2px solid var(--bg);border-radius:18px;padding:12px}
+canvas{width:100%;height:320px;display:block;touch-action:pan-y}
+.game{background:var(--card);border-radius:22px;padding:20px}
+.game svg{width:100%;max-width:360px;height:auto;display:block;fill:var(--blue)}
+details{border-bottom:2px solid var(--blue);padding:14px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0}
+ol{padding-left:20px;max-width:58ch}li{margin-bottom:10px}
+.lab p{margin:8px 4px 0}
+.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.work div{border-top:3px solid var(--ink);padding-top:14px}
+h3{font-size:1.25rem}
+</style>
+</head>
+<body>
+<main>
+<nav><span data-name>Tulsi Patel</span><a class="btn" data-mail href="mailto:tulsihpatel.02@gmail.com">Email me</a></nav>
+<p><b>Website under development, because so am I.</b></p>
+<div class="ask" role="group" aria-label="Choose the page colors" style="margin:0 0 28px"><button data-t="light">Light</button><button data-t="pastel">Pastel</button><button data-t="dark">Dark</button></div>
+<h1 style="max-width:18ch;font-size:clamp(2.1rem,5.5vw,3.6rem)">I’m curious why people do what they do at work, and where AI can help.</h1>
+<p>I’m <span data-name>Tulsi Patel</span>. I have an M.A. in Industrial-Organizational Psychology and HR internship experience in recruiting, onboarding and offboarding. So I’ve helped people say hello and goodbye. <b>I’m open to relocating</b>, because life should be fun.</p>
+<p style="color:var(--ink)"><b>Looking for work where people and data meet:</b> talent acquisition, HR coordination, people analytics, organizational development or UX research. The title matters less than the work.</p>
+<section>
+<h2>Things you might ask me</h2>
+<details><summary>Can you keep hiring moving?</summary><p>Yes, and I have the calendar tabs to prove it. At NSTEM I independently coordinated interview scheduling and candidate communication, for about 20 candidates and interns a week.</p></details>
+<details><summary>What do you do when the numbers look off?</summary><p>I don’t just chart them. In my hiring project, one duration field disagreed with the dates, so I calculated that wait from the dates and wrote down the limitation.</p></details>
+<details><summary>Why IO psychology?</summary><p>A process can look finished on a tracker and still leave people confused. IO psychology has me ask about both: did the step happen, and what was it like for the person?</p></details>
+<details><summary>Can we trust you with sensitive paperwork?</summary><p>At NSTEM I prepared offer letters, agreements and ID document requests, where accuracy and confidentiality were part of the job. Not the place for “oops, wrong attachment”.</p></details>
+<details><summary>Have you led anything?</summary><p>As vice president of my SHRM student chapter, I coordinated speaker events and programs, and contributed to a 30% increase in student engagement.</p></details>
+</section>
+<section>
+<h2>Projects</h2>
+<div class="game">
+<h3>The hidden cost of a slow hiring process</h3><p>I analyzed 10,500 synthetic recruiting records with SQL and Power BI. The longest average wait, about 16 days, was between the technical assessment and the final interview. I also found that one duration field didn’t match the dates, so I calculated it from the dates. With real data, I’d check scheduling and decision times next.</p><p><a href="https://github.com/tulsip25/hiring-process-analytics" target="_blank" rel="noopener" style="color:var(--blue)">See the project on GitHub</a></p>
+<p><b>Explore it: tap a question.</b></p>
+<div class="ask" role="group" aria-label="Pick a question about the project">
+<button aria-pressed="true" data-k="wait">Where is the longest wait?</button>
+<button aria-pressed="false" data-k="stop">Where do records stop?</button>
+<button aria-pressed="false" data-k="source">Which sources lead to hires?</button>
+<button aria-pressed="false" data-k="out">How do applications end?</button>
+</div>
+<div class="lab">
+<canvas id="c" role="img" aria-label="Dot chart for the selected question, described below"></canvas>
+<p id="say" aria-live="polite"></p>
+<p><small>Synthetic data: 10,500 recruiting records.</small></p>
+</div>
+<details><summary>What I’d ask next (untested)</summary><ol><li>Do long waits make good candidates withdraw?</li><li>Do candidates feel the process is fair and clear?</li><li>Are interviews structured and scored the same way for everyone?</li><li>Could AI help with scheduling or sorting feedback, with a person checking for errors and bias?</li></ol></details>
+</div>
+<div class="work" style="margin-top:28px">
+<div><h3>Workplace well-being research</h3><p>University of New Haven. I analyzed General Social Survey Quality of Work Life data on organizational support, mental health and absenteeism, and turned the patterns into recommendations. Tools included Excel, SPSS and R.</p></div>
+<div><h3>Organizational diagnosis and change planning</h3><p><b>Academic team project.</b> We reviewed stakeholder perspectives and organizational communications in a case organization.</p><p><b>Findings:</b> gaps in role clarity, communication and readiness for change.</p><p><b>Recommendations:</b> clearer leadership communication and stronger stakeholder engagement, supported by cross-functional forums, confidential feedback channels, regular communication reviews and transparent leadership reporting.</p></div>
+</div>
+</section>
+<section>
+<h2>Experience</h2>
+<div class="work">
+<div><h3>HR Intern, NSTEM</h3><p style="display:flex;flex-wrap:wrap;gap:4px 28px;color:var(--ink);font-weight:600"><span>Aug 2025 – Dec 2025</span><span>Remote</span></p><p>I coordinated interview scheduling and candidate communication for about 20 candidates and interns a week, supported onboarding and offboarding, and kept records in Airtable and Google Workspace.</p></div>
+<div><h3>Vice President, SHRM Student Chapter, University of New Haven</h3><p style="display:flex;flex-wrap:wrap;gap:4px 28px;color:var(--ink);font-weight:600"><span>Oct 2024 – Aug 2025</span><span>West Haven, CT</span></p><p>I coordinated speaker events and chapter programs, and contributed to a 30% increase in student engagement.</p></div>
+</div>
+</section>
+<section>
+<h2>Just for fun</h2>
+<div class="game" style="margin-bottom:28px">
+<h3>Would you wait?</h3>
+<p>You’re the candidate now. You just finished a technical assessment.</p>
+<p id="wd" aria-live="polite" style="color:var(--ink);font-weight:600"></p>
+<div class="ask" id="wb"></div>
+<p id="wo" aria-live="polite"></p>
+<p><small>A thought experiment. My synthetic data doesn’t show why anyone withdrew.</small></p>
+</div>
+</section>
+<section>
+<h2>Why this website exists</h2>
+<p>The job market is tough, and a résumé only says so much. So instead of just waiting for replies, I made this. I’m looking for a place to help, learn and do good work with people.</p>
+</section>
+<section>
+<h2>I’m brainstorming. Join me?</h2>
+<p>Got a question about hiring, people at work or AI? Send it my way.</p>
+<textarea id="q" rows="3" aria-label="Your question" placeholder="What’s on your mind?"></textarea>
+<button id="send" style="background:var(--blue);color:var(--on)">Send by email</button>
+<p style="margin-top:10px"><small>This opens your email app. Press send there to reach me.</small></p>
+</section>
+<section id="contact">
+<h2>Have work where people and data meet?</h2>
+<p>I’d be glad to talk. You can also find me on <a style="color:var(--blue)" href="https://linkedin.com/in/tulsihpatel" target="_blank" rel="noopener">LinkedIn</a> and <a style="color:var(--blue)" href="https://github.com/tulsip25" target="_blank" rel="noopener">GitHub</a>.</p>
+<a class="btn" data-mail href="mailto:tulsihpatel.02@gmail.com">Email me</a>
+</section>
+</main>
+<script>
+// name and email
+const NAME="Tulsi Patel", EMAIL="tulsihpatel.02@gmail.com";
+document.querySelectorAll('[data-name]').forEach(e=>e.textContent=NAME);
+if(EMAIL)document.querySelectorAll('[data-mail]').forEach(a=>a.href="mailto:"+EMAIL);
+const say={
+wait:"The longest average wait, about 16 days, is from technical assessment to final interview (highlighted). Dot counts here are illustrative.",
+stop:"For 49.9% of records, \u201cApplied\u201d is the furthest stage recorded (highlighted). That alone doesn\u2019t prove people dropped out.",
+source:"Referrals had the highest share of hires, 11%, and Glassdoor the lowest, 6.1%. Taller columns mean a higher share. This doesn\u2019t show cause."
+,out:"Highlighted dots were not rejected: 8.1% hired, 7.1% withdrew and 2.8% declined an offer. The other 81.9% were rejected."};
+const c=document.getElementById('c'),x=c.getContext('2d');
+let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
+const d=Array.from({length:150},(_,i)=>({i,a:r(),b:r(),c:r(),x:r(),y:r()}));
+let k='wait';
+let m=null;
+const stages=['Applied','Phone','Tech','Final','Offer'],src=['Refer','Campus','Hand.','Site','Indeed','Linked','Agency','Glass.'];
+function col(i,sizes,wide,step,gap){let g=0;while(i>=sizes[g])i-=sizes[g++];return [g,.015+g/sizes.length+(i%wide)*gap,.84-(i/wide|0)*step]}
+function goal(p){
+ if(k=='out')return [.08+(p.i%15)*.06,.06+(p.i/15|0)*.087,p.i>=123];
+ if(k=='source'){const [g,a,b]=col(p.i,[25,23,21,20,16,16,15,14],4,.11,.024);return [a,b,g==0]}
+ const [g,a,b]=col(p.i,[75,33,22,11,9],7,.07,.022);return [a,b,k=='stop'?g==0:g==2||g==3]}
+function draw(){
+ const w=c.clientWidth,h=c.clientHeight,z=devicePixelRatio||1;
+ if(c.width!=w*z){c.width=w*z;c.height=h*z}
+ x.setTransform(z,0,0,z,0,0);x.clearRect(0,0,w,h);
+ const cs=getComputedStyle(document.documentElement),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ let moving=false;
+ d.forEach(p=>{const [gx,gy,hot]=goal(p),e=still?1:.09;p.x+=(gx-p.x)*e;p.y+=(gy-p.y)*e;
+  if(Math.abs(gx-p.x)+Math.abs(gy-p.y)>.002)moving=true;
+  let X=p.x*w,Y=p.y*h;if(m){const dx=X-m[0],dy=Y-m[1],l=Math.hypot(dx,dy)||1;if(l<60){X+=dx/l*(60-l);Y+=dy/l*(60-l)}}
+  x.fillStyle=cs.getPropertyValue(hot?'--coral':'--blue');x.beginPath();x.arc(X,Y,w<500?3:4.5,0,7);x.fill()});
+ const L=k=='source'?src:k=='out'?[]:stages;x.fillStyle=cs.getPropertyValue('--soft');x.font=(w<500?10:13)+'px sans-serif';L.forEach((t,i)=>x.fillText(t,(.015+i/L.length)*w,h*.95));
+ if(moving)id=requestAnimationFrame(draw)}
+let id;
+function go(n){k=n;document.getElementById('say').textContent=say[n];
+ document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k==n));
+ cancelAnimationFrame(id);draw()}
+document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>go(b.dataset.k));
+addEventListener('resize',()=>go(k));
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',()=>go(k));
+go('wait');
+c.onpointermove=c.onpointerdown=e=>{const b=c.getBoundingClientRect();m=[e.clientX-b.left,e.clientY-b.top];go(k)};
+c.onpointerleave=()=>{m=null;go(k)};
+const $=i=>document.getElementById(i);
+const days=[[0,'“We’ll be in touch soon.” Feeling good.'],[2,'Inbox: a pizza coupon.'],[5,'Did they even get my assessment?'],[8,'You draft a follow-up. You delete it.'],[11,'Another company calls.'],[14,'You’ve started picturing yourself over there.'],[16,'An interview invite finally lands.']];
+let day=0;
+const btns=list=>{$('wb').replaceChildren(...list.map(([t,f])=>{const b=document.createElement('button');b.textContent=t;b.onclick=f;return b}))};
+function wait(n){day=n;const [d,t]=days[n];$('wd').textContent='Day '+d+': '+t;$('wo').textContent='';
+ if(n<6)btns([['Keep waiting',()=>wait(n+1)],['Withdraw',()=>end('You withdrew on day '+d+'.')]]);else end('You lasted all 16 days.')}
+function end(t){$('wo').textContent=t+' In my synthetic hiring data, the average wait at this step was about 16 days. Now you’re the recruiter. What do you send on day 5?';
+ btns([['Nothing yet',()=>pick('Silence leaves the candidate to fill in the story.')],['“Still reviewing!”',()=>pick('Better than silence, but they still don’t know when.')],['“You’ll hear by Friday the 12th.”',()=>pick('My pick: a clear date. Then keep it, or say why it moved.')]])}
+function pick(t){$('wo').textContent=t;btns([['Play again',()=>wait(0)]])}
+wait(0);
+$('send').onclick=()=>{location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('A question from your website')+'&body='+encodeURIComponent($('q').value)};
+const theme=t=>{document.documentElement.dataset.theme=t;document.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t==t));go(k)};
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>theme(b.dataset.t));
+c.onclick=()=>{const q=['wait','stop','source','out'];go(q[(q.indexOf(k)+1)%4])};
+</script>
+</body>
+</html>
