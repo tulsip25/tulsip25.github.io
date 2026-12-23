@@ -77,7 +77,7 @@ h3{font-size:1.25rem}
 </div>
 <div class="work" style="margin-top:28px">
 <div><h3>Workplace well-being research</h3><p>University of New Haven. I analyzed General Social Survey Quality of Work Life data on organizational support, mental health and absenteeism, and turned the patterns into recommendations. Tools included Excel, SPSS and R.</p></div>
-<div><h3>Case analysis: communication and change</h3><p>In an academic case, I looked for gaps in role clarity, communication and change readiness, then recommended cross-functional forums, confidential feedback and regular communication reviews.</p></div>
+<div><h3>Organizational diagnosis and change planning</h3><p><b>Academic team project.</b> We reviewed stakeholder perspectives and organizational communications in a case organization.</p><p><b>Findings:</b> gaps in role clarity, communication and readiness for change.</p><p><b>Recommendations:</b> clearer leadership communication and stronger stakeholder engagement, supported by cross-functional forums, confidential feedback channels, regular communication reviews and transparent leadership reporting.</p></div>
 </div>
 </section>
 <section>
@@ -106,7 +106,8 @@ h3{font-size:1.25rem}
 <h2>I’m brainstorming. Join me?</h2>
 <p>Got a question about hiring, people at work or AI? Send it my way.</p>
 <textarea id="q" rows="3" aria-label="Your question" placeholder="What’s on your mind?"></textarea>
-<button id="send">Open it in my email app</button>
+<button id="send" style="background:var(--blue);color:var(--on)">Send by email</button>
+<p style="margin-top:10px"><small>This opens your email app. Press send there to reach me.</small></p>
 </section>
 <section id="contact">
 <h2>Have work where people and data meet?</h2>
@@ -129,7 +130,7 @@ let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
 const d=Array.from({length:150},(_,i)=>({i,a:r(),b:r(),c:r(),x:r(),y:r()}));
 let k='wait';
 let m=null;
-const stages=['Applied','Phone','Technical','Final','Offer'],src=['Refer','Campus','Hand.','Site','Indeed','Linked','Agency','Glass.'];
+const stages=['Applied','Phone','Tech','Final','Offer'],src=['Refer','Campus','Hand.','Site','Indeed','Linked','Agency','Glass.'];
 function col(i,sizes,wide,step,gap){let g=0;while(i>=sizes[g])i-=sizes[g++];return [g,.015+g/sizes.length+(i%wide)*gap,.84-(i/wide|0)*step]}
 function goal(p){
  if(k=='out')return [.08+(p.i%15)*.06,.06+(p.i/15|0)*.087,p.i>=123];
