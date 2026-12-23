@@ -12,5 +12,3 @@ My portfolio on IO psychology, HR and people analytics, with an interest in AI.
 
 ## Updates
 - December 2026: First version of the site
-
-*Website under development, because so am I.*
