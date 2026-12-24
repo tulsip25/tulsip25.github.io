@@ -1,14 +1,13 @@
-# Tulsi Patel | Portfolio
+# Hey, I'm Tulsi!
 
-My portfolio on IO psychology, HR and people analytics, with an interest in AI.
+I study people, work with data, and occasionally ask too many questions.
 
-**Visit the site:** https://tulsip25.github.io
+My background is in Industrial-Organizational Psychology, with an interest in understanding human behavior, improving organizational decisions, and exploring where AI fits into all of this.
 
-## What’s inside
-- Answers to questions a recruiter might ask
-- My hiring process analytics project (synthetic data)
-- Research, a team project and HR experience
-- A short game about waiting as a candidate
+This repository is home to my personal website: a little corner of the internet where I share my work, experiments, interests, and whatever I'm currently curious about.
 
-## Updates
-- December 2026: First version of the site
+**Made with curiosity, chai breaks, and a lot of trial and error.**
+
+🌿 [Come explore](https://tulsip25.github.io)
+
+*Website under development, because so am I.*
