@@ -504,5 +504,7 @@ const metrics={mean:{values:[.70,.69,1.30],max:2,display:['0.70','0.69','1.30'],
 const metricBtns=[...root.querySelectorAll('[data-bm-metric]')];metricBtns.forEach(b=>b.addEventListener('click',()=>{const m=metrics[b.dataset.bmMetric];metricBtns.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));root.querySelectorAll('.bm-bar-row').forEach((row,i)=>{row.querySelector('.bm-track>div').style.width=(m.values[i]/m.max*100)+'%';row.querySelector('strong').textContent=m.display[i]});root.querySelectorAll('#bm-axis-labels span').forEach((x,i)=>x.textContent=m.axis[i]);root.querySelector('#bm-chart-caption').textContent=m.caption;root.querySelector('#bm-test').textContent=m.test;root.querySelector('#bm-interpretation').textContent=m.interpretation}));
 })();
 </script>
+ <script data-goatcounter="https://tulsip.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
